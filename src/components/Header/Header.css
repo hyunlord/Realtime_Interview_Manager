@@ -1,0 +1,73 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--bg-tertiary, #16213e);
+  border-bottom: 1px solid var(--border-color, #2d3748);
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  font-size: 24px;
+}
+
+.header-brand h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary, #e2e8f0);
+}
+
+.header-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.session-info {
+  font-size: 13px;
+  color: var(--text-muted, #718096);
+}
+
+.info-label {
+  font-weight: 600;
+  margin-right: 4px;
+  color: var(--text-primary, #e2e8f0);
+}
+
+.session-duration {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+  color: var(--accent-blue, #4299e1);
+  padding: 4px 10px;
+  background: rgba(66, 153, 225, 0.1);
+  border-radius: 4px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.session-badge {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.session-badge.active {
+  background: rgba(72, 187, 120, 0.15);
+  color: var(--accent-green, #48bb78);
+  border: 1px solid var(--accent-green, #48bb78);
+}

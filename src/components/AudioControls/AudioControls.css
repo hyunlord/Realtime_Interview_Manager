@@ -1,0 +1,133 @@
+.audio-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: var(--bg-tertiary, #16213e);
+  border-radius: 8px;
+}
+
+.audio-status {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-indicator.connected {
+  color: var(--accent-green, #48bb78);
+}
+
+.status-indicator.disconnected {
+  color: var(--accent-red, #fc8181);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status-indicator.connected .status-dot {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.capture-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-muted, #718096);
+  padding: 4px 10px;
+  background: var(--bg-secondary, #1a1a2e);
+  border-radius: 4px;
+}
+
+.capture-status.speaking {
+  color: var(--accent-green, #48bb78);
+  background: rgba(72, 187, 120, 0.1);
+}
+
+.capture-icon {
+  font-size: 14px;
+}
+
+.audio-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.source-select {
+  padding: 8px 12px;
+  font-size: 13px;
+  background: var(--bg-secondary, #1a1a2e);
+  color: var(--text-primary, #e2e8f0);
+  border: 1px solid var(--border-color, #2d3748);
+  border-radius: 6px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.source-select:focus {
+  border-color: var(--accent-blue, #4299e1);
+}
+
+.source-select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.capture-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.capture-button.start {
+  background: var(--accent-green, #48bb78);
+  color: white;
+}
+
+.capture-button.start:hover:not(:disabled) {
+  background: #38a169;
+}
+
+.capture-button.stop {
+  background: var(--accent-red, #fc8181);
+  color: white;
+}
+
+.capture-button.stop:hover:not(:disabled) {
+  background: #f56565;
+}
+
+.capture-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-icon {
+  font-size: 12px;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
